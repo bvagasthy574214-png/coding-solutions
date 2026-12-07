@@ -49,8 +49,8 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 
 **Language:** C  
 **Runtime:** 8 ms (beats 52.57%)  
-**Memory:** 12.6 MB (beats 26.91%)  
-**Submitted:** 2026-12-07T10:17:21.958Z  
+**Memory:** 12.4 MB (beats 48.64%)  
+**Submitted:** 2026-12-07T10:18:04.855Z  
 
 ```c
 
