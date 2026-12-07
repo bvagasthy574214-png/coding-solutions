@@ -1,7 +1,16 @@
 #include <stdio.h>
 
-int main() {
-	// your code goes here
+int main(void) {
+int F,C,G;
+scanf("%d%d%d",&F,&C,&G);
 
+int planB=C*G;
+if(F<planB)
+printf("A\n");
+else if (F>planB)
+printf("B\n");
+else
+printf("EQUAL\n");
+return 0;
 }
 
