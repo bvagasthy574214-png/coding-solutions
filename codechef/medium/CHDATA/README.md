@@ -77,12 +77,12 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T15:15:17.644Z  
+**Submitted:** 2026-12-07T15:16:08.733Z  
 
-```c_cpp
+```cpp
 #include <stdio.h>
 
 int main() {
