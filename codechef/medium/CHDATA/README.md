@@ -77,17 +77,26 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T15:21:55.064Z  
+**Submitted:** 2026-12-07T15:21:59.814Z  
 
-```cpp
+```c_cpp
 #include <stdio.h>
 
-int main() {
-	// your code goes here
+int main(void) {
+int F,C,G;
+scanf("%d%d%d",&F,&C,&G);
 
+int planB=C*G;
+if(F<planB)
+printf("A\n");
+else if (F>planB)
+printf("B\n");
+else
+printf("EQUAL\n");
+return 0;
 }
 
 
